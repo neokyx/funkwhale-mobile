@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="shuffle"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_shuffle"
+        android:shortcutShortLabel="@string/shuffle">
+        <intent
+            android:action="io.github.neokyx.funkwhalemobile.SHUFFLE"
+            android:targetClass="io.github.neokyx.funkwhalemobile.MainActivity"
+            android:targetPackage="io.github.neokyx.funkwhalemobile" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="search"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_search"
+        android:shortcutShortLabel="@string/search">
+        <intent
+            android:action="io.github.neokyx.funkwhalemobile.SEARCH"
+            android:targetClass="io.github.neokyx.funkwhalemobile.MainActivity"
+            android:targetPackage="io.github.neokyx.funkwhalemobile" />
+    </shortcut>
+</shortcuts>

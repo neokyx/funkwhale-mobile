@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Funkwhale Mobile</string>
+    <string name="player">Lecture en cours</string>
+    <string name="previous">Précédent</string>
+    <string name="play">Lire</string>
+    <string name="pause">Pause</string>
+    <string name="next">Suivant</string>
+    <string name="shuffle">Au hasard</string>
+    <string name="search">Rechercher</string>
+</resources>

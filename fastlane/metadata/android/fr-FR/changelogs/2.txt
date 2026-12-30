@@ -1,0 +1,1 @@
+Première version publique : écoute en arrière-plan, albums, artistes, listes de lecture, genres, recherche, favoris, file d'attente et minuteur. Compatible avec Funkwhale 1.x et 2.x.

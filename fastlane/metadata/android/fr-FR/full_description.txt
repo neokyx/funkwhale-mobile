@@ -1,0 +1,31 @@
+Funkwhale Mobile est un client Android pour Funkwhale, le serveur de musique libre et fédéré. Connectez-le à votre propre serveur ou à celui d'une communauté, et écoutez votre bibliothèque où que vous soyez. L'app fonctionne avec Funkwhale 1.x et 2.x et reconnaît la version toute seule.
+
+Écouter
+• La musique continue écran éteint ou dans une autre app
+• Commandes sur l'écran verrouillé, dans la notification et sur un casque
+• File d'attente à modifier, lecture aléatoire, répétition, minuteur d'arrêt
+• Qualité d'origine, ou allégée pour économiser les données mobiles
+
+Parcourir
+• Albums ajoutés et écoutés récemment, albums à redécouvrir
+• Albums, artistes, listes de lecture et genres
+• Recherche d'un artiste, d'un album ou d'un morceau
+• Un bouton pour tout écouter au hasard
+
+Avec un compte
+• Vos favoris, partagés avec le site de votre serveur
+• Ajout de morceaux à vos listes de lecture, ou à une nouvelle
+• Vos écoutes rejoignent votre historique Funkwhale
+
+Sans compte
+• Écoutez la musique publique des serveurs qui l'autorisent
+
+Vos données
+• L'app ne contient ni publicité ni outil de suivi
+• Elle échange uniquement avec le serveur Funkwhale que vous choisissez
+• Votre jeton d'accès est chiffré sur le téléphone, et votre mot de passe n'est pas enregistré
+
+Ce qu'il vous faut
+Un serveur Funkwhale en version 1 ou 2. L'app est disponible en français et en anglais, avec un thème clair et un thème sombre.
+
+Funkwhale Mobile est un projet indépendant. Il n'est ni édité ni approuvé par l'équipe de Funkwhale. L'écoute hors ligne, l'envoi de musique et l'administration des serveurs ne sont pas inclus.

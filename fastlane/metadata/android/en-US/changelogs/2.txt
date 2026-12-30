@@ -1,0 +1,1 @@
+First public release: background playback, albums, artists, playlists, genres, search, favourites, queue and sleep timer. Works with Funkwhale 1.x and 2.x.

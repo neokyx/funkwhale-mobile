@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ground">#F7F5EF</color>
+    <color name="brand">#05769D</color>
+    <color name="orange">#FF7A2F</color>
+    <color name="orange_deep">#C94A0A</color>
+    <color name="foam">#D9F1F6</color>
+    <color name="paper">#FFFFFF</color>
+</resources>
