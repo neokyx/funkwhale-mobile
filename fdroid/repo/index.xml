@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><fdroid><repo icon="icon.png" name="Funkwhale Mobile" pubkey="3082050e308202f6a003020102020900e581b1eee1fe7b94300d06092a864886f70d01010c05003034310f300d060355040a13066e656f6b79783121301f0603550403131846756e6b7768616c65204d6f62696c6520462d44726f69643020170d3236313233303135343035305a180f32303536313232323135343035305a3034310f300d060355040a13066e656f6b79783121301f0603550403131846756e6b7768616c65204d6f62696c6520462d44726f696430820222300d06092a864886f70d01010105000382020f003082020a0282020100c46be370bbb77ddc0f9435dbb9c1aef80865463a0470c1bbeb953a8a9f14eafa7a60091cef9df288f8b56bf4add4c30bda91358be5c158466e67c610dfaac960277dca29584e90f7f732e2afc74982c7ae7c6645eae87e64bc4876d70a22f6ebcbd69d66a99e9450502e55117b03abaed7e2dc438216711af8a8c3a73a5160a5057f9deb2920c4f5268c52dafc43bbf0e661c9bb0dc064d9c0af946214e230f5df7229b219d6492c9c55a6a3cdf5f3466d6abf63ded769517acc253c30361173f470cc0215d3b76f7bffd1431fc03fb0c017834bcf94215add4284c180866bc7c93da10600f07bbd7ecf6918c277b208c9ab762ad844d43e47c5711d3c68a788967afde880badbbb6ec1418a767fdeea494dd7ff2a25fd87c53627d3297dbb8c34c951da64bfc1b278829db9e5bc50a227fcc02ba91cb8b0d3c450739fd7142984bd5a8a02b6044621f1e8c2bb464a8b72369a87c64a6196f6b92c6aaa5d0348572125d3c854d847d9473d2c65892363da3ebcbf22775b8b1bd8105b0f8372a0f921d182f4dc7c7d978e343f10682df8ea3f864a1e96850ee0534f26fee63108159363747abb61be82513d4596cd26911b73d764a350c74f50381e805e224c750237c0e1e4b3e66b9b7285e5363c36ff3f722c825773039880151bc1e28e7f6c98fc07a02181b7b21d7b88a318b30c56c38b5d67bc244d8d44f4fcd048d912150203010001a321301f301d0603551d0e04160414c5984b78c713638d4a701cc268729ac8365a6100300d06092a864886f70d01010c0500038202010041228af02bb9917e72ce88a50664d256ccd671cc24496186b4e10944b268b13fc4db2941e6eeffa554fbcbbfedfce9e8728c3db336df79fbd92d7c7b97a0e26f2722e0edb82ca446bcf00d36ebbcff0379aa4eae33010fd31ee106e3b72ccb9abcea6fcf810a1c7439877e932c4a2b7ab65108316b010f3e586ae939090839b2670301752a9588ecb8f22e183e8edda364b0ba3d47a20daf30e3aa3f88ba160b09c99f6adf6c2c19d2046f65e46edeaf28fd47f30908ff77acd3c9200755f3a21b31faebca4b48b3d30f5bb64134115373c830dbab6263060bd30ca36d4e6cddaf7a45ee642a83465627ae79ae31b2d88d747ec62997a5d9c7bc28a1ab9ec5251d3f9cc0a1b8ef433f42af6d9f8495358d449912d048c57c5988aa29d96289c02e7122f73856a14585355d89c7582a65da6b641621a414a101829163d19c9f836a216b96a6d7f9a61c44487e58dac34fb94a06d25ca0f12ac137706085d36622a9dd5467f8162707656f07f45537a1bc55d0f38fe37082b2d9cbe57a8ee30def9b6a11365579339bcdd64d7dfd12c3f298fd28586ec916dc3138366d7ea23a8651b6e91a3768d176d3b24170757ce386722769fbab6fb00303a410a01502e7ce38ffaaa8289a4d16eeab5a26156d4bc04ff65d0b5b970ce27ae9135588dcd25cd889a1785273b12d94d373d52a3e434a15fd721d4c4a50878b3045539c620164" timestamp="1798646634" url="https://neokyx.github.io/funkwhale-mobile/fdroid/repo" version="20002"><description>Dépôt de Funkwhale Mobile, client Android non officiel pour Funkwhale. / Repository for Funkwhale Mobile, an unofficial Android client for Funkwhale.</description><mirror>https://raw.githubusercontent.com/neokyx/funkwhale-mobile/gh-pages/fdroid/repo</mirror></repo><application id="io.github.neokyx.funkwhalemobile"><id>io.github.neokyx.funkwhalemobile</id><added>2026-12-30</added><lastupdated>2026-12-30</lastupdated><name>Funkwhale Mobile</name><summary>Listen to the music on your Funkwhale server, version 1 or 2</summary><desc>Funkwhale Mobile is an Android client for Funkwhale, the free and federated music server. Connect it to your own server or to a community's, and listen to your library wherever you are. The app works with Funkwhale 1.x and 2.x and recognises the version by itself.
+
+Listen
+• Music keeps playing with the screen off or in another app
+• Controls on the lock screen, in the notification and on headphones
+• Editable queue, shuffle, repeat, sleep timer
+• Original quality, or lighter to save mobile data
+
+Browse
+• Recently added and recently played albums, albums to rediscover
+• Albums, artists, playlists and genres
+• Search for an artist, an album or a track
+• One button to shuffle everything
+
+With an account
+• Your favourites, shared with your server's website
+• Add tracks to your playlists, or to a new one
+• What you play joins your Funkwhale history
+
+Without an account
+• Listen to the public music of servers that allow it
+
+Your data
+• No ads and no tracking tools
+• The app only talks to the Funkwhale server you choose
+• Your access token is encrypted on the phone, and your password isn't stored
+
+What you need
+A Funkwhale server, version 1 or 2. The app is available in English and French, with light and dark themes.
+
+Funkwhale Mobile is an independent project. It is neither published nor endorsed by the Funkwhale team. Offline listening, uploading music and server administration are not included.
+</desc><license>MIT</license><categories>Multimedia</categories><category>Multimedia</category><web></web><source>https://github.com/neokyx/funkwhale-mobile</source><tracker>https://github.com/neokyx/funkwhale-mobile/issues</tracker><changelog>https://github.com/neokyx/funkwhale-mobile/releases</changelog><author>neokyx</author><marketversion>1.0.0</marketversion><marketvercode>2</marketvercode><package><version>1.0.0</version><versioncode>2</versioncode><apkname>io.github.neokyx.funkwhalemobile_2.apk</apkname><hash type="sha256">75d153ee4fae00ef0a159b332bd3b0d5c063c6f39673d173786a074a2fb9d31f</hash><size>179615</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-30</added><sig>d5b5bc88a50e564b3001c0b57fd389f3</sig><permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_MEDIA_PLAYBACK,INTERNET,WAKE_LOCK</permissions></package></application></fdroid>
